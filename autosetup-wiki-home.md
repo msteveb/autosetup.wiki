@@ -14,3 +14,4 @@ If you know of a project which is using autosetup, please update this list.
 * [Fossil SCM](http://fossil-scm.org/)
 * [µWeb Embedded Web Framework](http://uweb.workware.net.au/)
 * [PDP-8 Emulator](https://tangentsoft.com/pidp8i/)
+* [neomutt](https://neomutt.org/dev/build/autosetup)
